@@ -13,6 +13,10 @@ The rest of the time I overthink, work on my projects, read books, study new thi
 
 **[Roamie](https://roamie.ai)** — A proactive AI travel companion, currently in closed beta. An agent that helps you navigate travel logistics with tips and warnings, and keeps an eye on important changes while you stay present. The code is private, but I'm always happy to talk about it.
 
+**[Book Hopper](https://bookhopper.app)** — A store-neutral library and reading journal: every copy you own, every way you read. The free [2026 recap](https://bookhopper.app/2026) is open now (it reads your Goodreads or StoryGraph export in the browser and turns your whole year into cards), and the app is on its way.
+
+**[Defrost](https://defrostjournal.com)** — A pocket companion for paper journals, in early days. Pull a spark for what to write, roll the dice for how to put it on the page, then pick up a pen. There's a [free printable starter kit](https://defrostjournal.com/kit/defrost-starter-kit.pdf) too.
+
 ### Find me
 
 ✍🏼 [Unclosed Tabs](https://unclosedtabs.bearblog.dev/) 👩🏼‍💻 [LinkedIn](https://linkedin.com/in/priscilapower)
